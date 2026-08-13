@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Poems</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="poems-page">
+
+        <div class="poems-stars"></div>
+
+       <div class="poems-header">
+    <h1>Words I Couldn't Say</h1>
+
+    <p>
+        These are the poems I wrote about you,
+        about us.
+    </p>
+
+    <p class="poems-note">
+        There are more, if you ever want me to send them to you.
+    </p>
+</div>
+
+
+        <div class="poems-grid">
+
+            <button class="poem-card" onclick="openPoem(1)">
+    <span>🌙</span>
+    <strong>I Can't Love You Out Loud</strong>
+    <small>Some things we never got to have</small>
+</button>
+
+            <button class="poem-card" onclick="openPoem(2)">
+    <span>🕯️</span>
+    <strong>My Fear Is Silence</strong>
+    <small>What if I don't have enough time?</small>
+</button>
+<button class="poem-card" onclick="openPoem(3)">
+                <span>🌌</span>
+                <strong>You Were Never My Habit</strong>
+                <small>Some people become your solace</small>
+            </button>
+
+          <button class="poem-card" onclick="openPoem(4)">
+    <span>🌹</span>
+    <strong>I Wanted To Be Loved</strong>
+    <small>I wanted to know how it feels</small>
+</button>
+            <button class="poem-card" onclick="openPoem(5)">
+    <span>☕</span>
+    <strong>I Guess I'll Never Know</strong>
+    <small>All the little things I never learned</small>
+</button>
+            <button class="poem-card" onclick="openPoem(6)">
+    <span>🥀</span>
+    <strong>Again, You Got This Wrong</strong>
+    <small>Our separation was never just bodily</small>
+</button>
+            <button class="poem-card" onclick="openPoem(7)">
+                <span>🌕</span>
+                <strong>Loving You Is...</strong>
+                <small>Like loving the moon</small>
+            </button>
+
+          <button class="poem-card" onclick="openPoem(8)">
+                <span>✨</span>
+                <strong>If Only I Had Enough Words</strong>
+                <small>You don't know how much I love you</small>
+            </button>
+
+           <button class="poem-card" onclick="openPoem(9)">
+                <span>🔥</span>
+                <strong>I Fought A War</strong>
+                <small>I battled my own broken parts for you</small>
+            </button>
+
+          <button class="poem-card" onclick="openPoem(10)">
+                <span>🌊</span>
+                <strong>Different Shores</strong>
+                <small>Two hearts, one rhythm</small>
+            </button>
+
+         <button class="poem-card" onclick="openPoem(11)">
+                <span>🌅</span>
+                <strong>Keep Me Somewhere</strong>
+                <small>If you can't choose me</small>
+            </button>
+
+            <button class="poem-card special-poem-card" onclick="openPoem(12)">
+    <span>🫂</span>
+    <strong>The Day We Met</strong>
+    <small>I wrote this after I met you</small>
+</button>
+        </div>
+<div class="poem-view" id="poemView">
+
+    <button class="close-poem" onclick="closePoem()">
+        ← Back to poems
+    </button>
+
+    <div class="poem-paper">
+        <h1 id="poemTitle"></h1>
+
+        <div id="poemText"></div>
+    </div>
+
+</div>
+
+        <button class="back-btn poems-back"
+                onclick="window.location.href='menu.html'">
+            ← Back to the stars
+        </button>
+
+    </section>
+<script src="script.js"></script>
+</body>
+</html>

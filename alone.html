@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>When You Feel Alone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="alone-page">
+
+        <div class="alone-container">
+
+            <div class="alone-icon">🫂</div>
+
+            <h1>When You Feel Alone</h1>
+
+            <p class="alone-intro">
+                Choose what you need right now.
+            </p>
+
+            <div class="comfort-options">
+
+                <button class="comfort-btn" onclick="showComfort('quiet')">
+                    🌙
+                    <span>Just Stay Here</span>
+                </button>
+
+                <button class="comfort-btn" onclick="showComfort('someone')">
+                    🫂
+                    <span>I Need Someone</span>
+                </button>
+
+                <button class="comfort-btn" onclick="showComfort('bad-day')">
+                    🌧️
+                    <span>I'm Having a Bad Day</span>
+                </button>
+
+                <button class="comfort-btn" onclick="showComfort('breathe')">
+                    🌿
+                    <span>I Need To Breathe</span>
+                </button>
+
+                <button class="comfort-btn" onclick="showComfort('distract')">
+                    ✨
+                    <span>Distract Me</span>
+                </button>
+                <button class="comfort-btn" onclick="showComfort('loved-ones')">
+    💌
+    <span>From Your Loved Ones</span>
+</button>
+
+            </div>
+
+            <div id="comfort-message" class="comfort-message"></div>
+
+<button id="another-choice" class="another-choice" onclick="resetComfort()">
+    ↩ Choose another
+</button>
+<button class="back-btn" onclick="window.location.href='menu.html'">
+    ← Back to the stars
+</button>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
